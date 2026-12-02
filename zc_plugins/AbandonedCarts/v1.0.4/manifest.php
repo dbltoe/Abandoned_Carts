@@ -94,7 +94,7 @@ return [
         . 'back exactly as they left it. Works for customers with an account and for One Page Checkout '
         . 'guests who saved their contact details, and stops the moment they order.'
         . $acLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // Plugins Library id. 0 until the Library assigns one (submissions are on
     // hold); it must be set before the first store installs from the Library.
     'pluginId' => 0,
