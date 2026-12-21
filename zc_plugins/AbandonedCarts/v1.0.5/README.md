@@ -1,6 +1,6 @@
 # Abandoned Carts
 
-Version 1.0.4 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Emails shoppers who left items in their cart, automatically, with a link that puts the cart back exactly as they left it.
 
@@ -27,7 +27,7 @@ Carts are recorded only once the shopper can be emailed, and only when your sett
 
 ## Installing
 
-1. Upload the `zc_plugins/AbandonedCarts` folder from this package into your store's `zc_plugins` folder, so you have `zc_plugins/AbandonedCarts/v1.0.4/manifest.php`.
+1. Upload the `zc_plugins/AbandonedCarts` folder from this package into your store's `zc_plugins` folder, so you have `zc_plugins/AbandonedCarts/v1.0.5/manifest.php`.
 2. In the admin, open **Modules > Plugin Manager**, select **Abandoned Carts** and click **Install**.
 3. Set up the scheduler (next section). Nothing is sent until it runs.
 4. Look over **Configuration > Abandoned Carts**. The defaults are a good start.

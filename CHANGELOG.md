@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.5] - 2026-12-20
+
+Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions. Nothing changes on the storefront, in the emails or in the settings.
+
+### Changed
+
+- The author name is now myZenCartZone.com (dbltoe), in place of My Zen Cart Host (dbltoe): in the manifest (the Author line in Plugin Manager) and in the README's byline and License statement.
+- The manifest now carries the plugin's Plugins Library ID, so Plugin Manager can show when a newer version is available.
+
+Upgrading: put the v1.0.5 folder beside the old one and click **Upgrade** in Admin > Modules > Plugin Manager. Your settings, records, scheduler key and link secret are kept.
+
 ## [1.0.4] - 2026-11-27
 
 On Zen Cart 2.1 and later nothing changes on the storefront, in the emails or in the settings.
@@ -63,6 +74,7 @@ First release.
 - Preview Email definition for the reminder.
 - Hooks for Abandoned Carts Pro: up to three reminders, step wording, a coupon (`NOTIFY_ABANDONED_CARTS_BEFORE_COMPOSE`, `NOTIFY_ABANDONED_CARTS_SCHEDULER_END`).
 
+[1.0.5]: https://github.com/dbltoe/Abandoned_Carts/releases/tag/v1.0.5
 [1.0.4]: https://github.com/dbltoe/Abandoned_Carts/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dbltoe/Abandoned_Carts/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Abandoned_Carts/releases/tag/v1.0.2

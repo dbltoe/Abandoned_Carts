@@ -87,7 +87,7 @@ $acLinks = '<div style="margin:10px 0 0;padding:0 0 0 ' . $acGap . '">'
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.4',
+    'pluginVersion' => 'v1.0.5',
     'pluginName' => 'Abandoned Carts',
     'pluginDescription' =>
         'Emails shoppers who left items in their cart, automatically, with a link that puts the cart '
@@ -97,8 +97,8 @@ return [
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // Plugins Library id. 0 until the Library assigns one (submissions are on
     // hold); it must be set before the first store installs from the Library.
-    'pluginId' => 0,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'pluginId' => 3031,
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $acGithubUrl,
     'pluginGroups' => [],

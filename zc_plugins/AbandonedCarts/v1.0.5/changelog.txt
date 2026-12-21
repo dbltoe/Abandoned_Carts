@@ -1,6 +1,21 @@
 Abandoned Carts -- changelog
 ============================
 
+v1.0.5
+------
+Released 2026-12-20.
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- The author name is now myZenCartZone.com (dbltoe), in place of My Zen
+  Cart Host (dbltoe): in Plugin Manager's Author line and in the
+  README's byline and License statement.
+- The manifest now carries the plugin's Plugins Library ID, so Plugin
+  Manager can show when a newer version is available.
+- Nothing changes on the storefront, in the emails or in the settings.
+- Upgrade: put the v1.0.5 folder beside the old one and click Upgrade
+  in Plugin Manager. Your settings, records, scheduler key and link
+  secret are kept.
+
 v1.0.4
 ------
 Released 2026-11-27.
